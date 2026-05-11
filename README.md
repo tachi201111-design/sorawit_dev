@@ -76,6 +76,6 @@
 
 ## 🗺️ My Learning Journey
 
-- 📌 **2024** — เริ่มต้นกับ Vibe Coding + AI Prompting
-- 🔧 **2025** — สร้าง n8n automation workflow แรกที่ใช้งานจริง / พัฒนา AI Content System / เริ่ม Etsy AI Hybrid System
-- 🎯 **2026** — ยื่น TCAS Portfolio → KKU Computer Science
+- 📌 **2025** — เริ่มต้นกับ Vibe Coding + AI Prompting
+- 🔧 **2026** — สร้าง n8n automation workflow แรกที่ใช้งานจริง / พัฒนา AI Content System / เริ่ม Etsy AI Hybrid System
+- 🎯 **2027** — ยื่น TCAS Portfolio → KKU Computer Science
