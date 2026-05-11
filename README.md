@@ -47,6 +47,8 @@
 
 🎬 **[ดู Demo Video](#)** &nbsp;&nbsp; 📁 **[ดู Workflow](#)**
 
+รายละเอียด workflow ไม่เปิดเผยสู่สาธารณะเนื่องจากเป็น proprietary system ที่ใช้งานจริงในเชิงธุรกิจ — พร้อมสาธิตแบบ live demo ในวันสัมภาษณ์
+
 ---
 
 ### 🛒 Etsy AI Hybrid System *(In Progress)*
