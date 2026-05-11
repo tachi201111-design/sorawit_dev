@@ -12,10 +12,10 @@
 
 ## 🧠 About Me
 
-🎓 **ม.4 Student** @ Khon Kaen, Thailand  
-🎯 **Goal:** Computer Science — Khon Kaen University (TCAS Portfolio)  
-🤖 **Obsessed with:** Building real automation systems with n8n + AI  
-🛠️ **Philosophy:** If I do it more than once — I automate it
+🎓 **Platinum Programmer Student** @ KhonKaenwittayayon  
+📚 **Specialized Curriculum:** Data Structures · Python · 
+   Web Programming · App Development · Computer Networks  
+🎯 **Goal:** Computer Science — KKU (TCAS Portfolio)
 
 ---
 
@@ -74,8 +74,9 @@
 
 ---
 
+
 ## 🗺️ My Learning Journey
 
-- 📌 **2025** — เริ่มต้นกับ Vibe Coding + AI Prompting
-- 🔧 **2026** — สร้าง n8n automation workflow แรกที่ใช้งานจริง / พัฒนา AI Content System / เริ่ม Etsy AI Hybrid System
-- 🎯 **2027** — ยื่น TCAS Portfolio → KKU Computer Science
+- 📌 **2026** — เริ่มต้นกับ Vibe Coding + AI Prompting / สร้าง n8n workflow แรกที่ใช้งานจริง
+- 🔧 **2027** — พัฒนา AI Content System / เริ่ม Etsy AI Hybrid System  
+- 🎯 **2028** — ยื่น TCAS Portfolio → KKU Computer Science 🎯
